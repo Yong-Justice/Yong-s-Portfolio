@@ -1,16 +1,16 @@
-import { ArrowUpRight, ExternalLink, Github, LockKeyhole } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
+import { ArrowUpRight, ExternalLink, Github, LockKeyhole } from "lucide-react";
 import type { Project } from "@/src/content/projects";
 import type { Locale } from "@/src/content/site-config";
-import { InterfaceIllustration } from "./interface-illustration";
 import { CurvedArrow, FolderMark, IrregularStar, Sparkles, Tape } from "./motifs";
 
 export function ProjectSpread({ project, locale, order }: { project: Project; locale: Locale; order: number }) {
   const fr = locale === "fr";
   const labels = fr
-    ? { problem: "Problème", role: "Rôle", study: "Voir l’étude", private: "Dépôt source privé" }
-    : { problem: "Problem", role: "Role", study: "View case study", private: "Private source repository" };
-  const illustration = project.illustration ?? "case";
+    ? { problem: "Le besoin", role: "Mon travail", study: "Voir le projet", live: "Ouvrir le site", private: "Projet client" }
+    : { problem: "The need", role: "My work", study: "Project details", live: "Open the project", private: "Client project" };
+  const firstShot = project.screenshots?.[0];
 
   return (
     <section id={`project-${order}`} className={`editorial-project project-${order}`}>
@@ -20,7 +20,7 @@ export function ProjectSpread({ project, locale, order }: { project: Project; lo
           <h2>{project.name}</h2>
           {project.statusLabel && <span className="project-stage">{project.statusLabel[locale]}</span>}
           <p className="project-summary">{project.summary[locale]}</p>
-          {project.confidentiality && <span className="privacy-note"><LockKeyhole size={14}/>{project.confidentiality[locale] || labels.private}</span>}
+          {project.confidentiality && <span className="privacy-note"><LockKeyhole size={14}/>{labels.private}</span>}
           <dl>
             <div><dt>{labels.problem}</dt><dd>{project.problem[locale]}</dd></div>
             <div><dt>{labels.role}</dt><dd>{project.role[locale]}</dd></div>
@@ -28,19 +28,32 @@ export function ProjectSpread({ project, locale, order }: { project: Project; lo
           </dl>
           <div className="project-actions">
             <Link className="editorial-link" href={`/${locale}/work/${project.slug}`}>{labels.study}<ArrowUpRight/></Link>
-            {project.liveUrl && <a className="project-action-pill" href={project.liveUrl} target="_blank" rel="noreferrer">{project.liveLabel?.[locale] ?? (fr ? "Application" : "Live application")}<ExternalLink/></a>}
-            {project.repositoryUrl && <a className="project-action-pill" href={project.repositoryUrl} target="_blank" rel="noreferrer"><Github/>{fr ? "Dépôt GitHub" : "GitHub repository"}</a>}
+            {project.liveUrl && <a className="project-action-pill" href={project.liveUrl} target="_blank" rel="noreferrer">{project.liveLabel?.[locale] ?? labels.live}<ExternalLink/></a>}
+            {!project.liveUrl && project.repositoryUrl && <a className="project-action-pill" href={project.repositoryUrl} target="_blank" rel="noreferrer"><Github/>{fr ? "Voir le projet" : "View project"}<ExternalLink/></a>}
           </div>
         </div>
         <div className="project-collage">
           <Tape/>
-          <InterfaceIllustration type={illustration}/>
-          <div className="mobile-shot"><InterfaceIllustration type={illustration} compact/></div>
+          {firstShot ? (
+            <figure className="project-capture-preview">
+              <Image src={firstShot.src} alt={firstShot.alt[locale]} width={1440} height={1000} sizes="(max-width: 700px) 90vw, 55vw"/>
+              <figcaption>{fr ? "Aperçu visuel · ouvre le projet pour voir sa version actuelle." : "Visual preview · open the project to see its current version."}</figcaption>
+            </figure>
+          ) : (
+            <div className="project-illustrative-preview">
+              <span>{fr ? "VISUEL ILLUSTRATIF" : "ILLUSTRATIVE VISUAL"}</span>
+              <p>{fr ? "Ce visuel n’est pas une capture de l’application. Clique sur le lien pour découvrir le projet." : "This is not an application screenshot. Open the link to see the project itself."}</p>
+              {project.liveUrl ? (
+                <a href={project.liveUrl} target="_blank" rel="noreferrer">{fr ? "Découvrir le projet" : "Visit the project"}<ArrowUpRight size={17}/></a>
+              ) : project.repositoryUrl ? (
+                <a href={project.repositoryUrl} target="_blank" rel="noreferrer">{fr ? "Voir le projet" : "View the project"}<ArrowUpRight size={17}/></a>
+              ) : <span className="preview-stage">{project.statusLabel?.[locale] ?? (fr ? "En développement" : "In development")}</span>}
+            </div>
+          )}
           {project.slug === "nexacase" && <FolderMark className="folder-doodle"/>}
           <IrregularStar className="project-star"/>
           <Sparkles className="project-sparkles"/>
           <CurvedArrow className="project-arrow"/>
-          <span className="annotation">{fr ? "un système clair →" : "clear system →"}</span>
         </div>
       </div>
     </section>
