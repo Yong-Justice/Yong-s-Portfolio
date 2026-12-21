@@ -2,15 +2,57 @@ import type { Locale } from "./site-config";
 
 export const education: Record<Locale, { title: string; school: string; note: string }[]> = {
   en: [
-    { title: "Bachelor’s Degree in Software Engineering — Data Analysis", school: "ICT University", note: "Degree completed in 2026." },
-    { title: "Professional Certificate in Data Analysis", school: "VisionConception Academy", note: "One-year applied programme covering data preparation, analysis, and reporting." },
-    { title: "Microsoft Office Specialist — Level 3", school: "Professional certification", note: "Word, Excel, PowerPoint, and productivity tools." },
-    { title: "GCE Advanced Level — Science", school: "GBHS Emana", note: "Chemistry, ICT, and Biology." },
+    {
+      title: "Bachelor's Degree in Software Engineering — Data Analysis specialisation",
+      school: "Institute of Management and Entrepreneurship",
+      note: "2024",
+    },
+    {
+      title: "Higher National Diploma (HND) — Information Technology",
+      school: "Institute of Management and Entrepreneurship",
+      note: "2021",
+    },
+    {
+      title: "Accounting and Finance — one-year programme",
+      school: "Coursera",
+      note: "Certificate obtained in 2025",
+    },
+    {
+      title: "Microsoft Office Certification — Level 3",
+      school: "CORE",
+      note: "Office productivity tools",
+    },
+    {
+      title: "GCE Advanced Level — Science",
+      school: "GBHS Emana",
+      note: "Chemistry · Mathematics · ICT",
+    },
   ],
   fr: [
-    { title: "Licence / Bachelor en Génie logiciel — Analyse de données", school: "ICT University", note: "Diplôme obtenu en 2026." },
-    { title: "Certificat professionnel en Analyse de données", school: "VisionConception Academy", note: "Programme appliqué d’un an en préparation, analyse et reporting des données." },
-    { title: "Microsoft Office Specialist — Niveau 3", school: "Certification professionnelle", note: "Word, Excel, PowerPoint et outils de productivité." },
-    { title: "GCE Advanced Level — Série scientifique", school: "GBHS Emana", note: "Chimie, ICT et Biologie." },
+    {
+      title: "Licence en génie logiciel — spécialisation en analyse de données",
+      school: "Institute of Management and Entrepreneurship",
+      note: "2024",
+    },
+    {
+      title: "Higher National Diploma (HND) — Informatique / Technologies de l'information",
+      school: "Institute of Management and Entrepreneurship",
+      note: "2021",
+    },
+    {
+      title: "Comptabilité et finance — programme d'un an",
+      school: "Coursera",
+      note: "Certificat obtenu en 2025",
+    },
+    {
+      title: "Certification Microsoft Office — niveau 3",
+      school: "CORE",
+      note: "Outils bureautiques",
+    },
+    {
+      title: "GCE Advanced Level — série scientifique",
+      school: "GBHS Emana",
+      note: "Chimie · Mathématiques · ICT",
+    },
   ],
 };
