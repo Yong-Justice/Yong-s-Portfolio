@@ -86,9 +86,9 @@ export const projects: Project[] = [
     liveUrl: "https://xn--n-deutschprfungen-d3b.com/",
     liveLabel: { en: "Visit platform", fr: "Visiter la plateforme" },
     illustration: "exam",
-    statusLabel: { en: "Private client work · private source", fr: "Projet client privé · source privée" },
+    statusLabel: { en: "Client project", fr: "Projet client" },
     statusNote: { en: "This is a client product. The case study intentionally excludes proprietary exam content, account details and administration data; only the contribution areas documented for the portfolio are shown.", fr: "Il s'agit d'un produit client. La fiche exclut volontairement les contenus d'examen propriétaires, les détails de comptes et les données d'administration ; seules les contributions documentées pour le portfolio sont présentées." },
-    repositoryVisibility: "private", confidentiality: { en: "Private repository — client confidentiality", fr: "Dépôt privé — confidentialité client" },
+    repositoryVisibility: "private", confidentiality: { en: "Client project · confidential details", fr: "Projet client · informations confidentielles" },
   },
   {
     slug: "mboafix", index: "SYS—04", name: "MboaFix", status: "in-development", year: "2026", hasCaseStudy: true,
