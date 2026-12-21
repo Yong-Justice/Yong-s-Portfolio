@@ -22,7 +22,7 @@ The repository status report records 72 passing tests for the pure Kotlin core. 
 
 ## CV and profile details to confirm
 
-The two supplied CVs list **Institute of Management and Entrepreneurship** for the Software Engineering degree and HND. The publicly indexed LinkedIn profile currently displays **ICT University** under education. The portfolio uses the supplied CV wording pending confirmation.
+The CV is the authoritative source for education. The correct institution for the Software Engineering degree and HND is **Institute of Management and Entrepreneurship**. Do not substitute ICT University based on the LinkedIn listing.
 
 The CV page uses the browser's print dialog to save the web CV as PDF. It does not link to a static PDF because the previous configured PDF paths were not present in the portfolio repository.
 
@@ -41,4 +41,4 @@ The GitHub Actions workflow `.github/workflows/portfolio-verification.yml` runs 
 
 ## Deployment
 
-The Vercel project associated with the portfolio domain appears under the **yong-justices-projects** team. The connected Vercel integration in the current session only lists the separate **Areniq** team; access to the portfolio's Vercel project is not granted here. Do not merge or claim a production deployment based only on this source update.
+The portfolio's GitHub/Vercel status check points to a Vercel team/access context that is not available to the connected Vercel integration. The integration currently lists only the **Areniq** team, so it cannot inspect or deploy the portfolio project in its owning team. The exact reason for the failed Vercel check still needs confirmation in the Vercel dashboard. Do not merge or claim a production deployment based only on this source update.
