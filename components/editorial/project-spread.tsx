@@ -36,7 +36,7 @@ export function ProjectSpread({ project, locale, order }: { project: Project; lo
           <Tape/>
           {firstShot ? (
             <figure className="project-capture-preview">
-              <Image src={firstShot.src} alt={firstShot.alt[locale]} width={1440} height={1000} sizes="(max-width: 700px) 90vw, 55vw"/>
+              <Image src={firstShot.src} alt={fr ? "Aperçu illustratif — ouvre le projet pour voir sa version actuelle." : "Illustrative preview — open the project to see its current version."} width={1440} height={1000} sizes="(max-width: 700px) 90vw, 55vw"/>
               <figcaption>{fr ? "Aperçu visuel · ouvre le projet pour voir sa version actuelle." : "Visual preview · open the project to see its current version."}</figcaption>
             </figure>
           ) : (
