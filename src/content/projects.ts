@@ -6,7 +6,7 @@ export type Project = {
   year: string; role: LocalText; summary: LocalText; problem: LocalText; context: LocalText; constraints: Record<Locale, string[]>;
   responsibilities: Record<Locale, string[]>; features: Record<Locale, string[]>; stack: string[];
   decisions: Record<Locale, { title: string; description: string }[]>; outcomes: Record<Locale, string[]>; lessons: Record<Locale, string[]>;
-  next: Record<Locale, string[]>; liveUrl?: string; liveLabel?: LocalText; repositoryUrl?: string; screenshots?: { src: string; alt: LocalText; kind?: "desktop" | "mobile" }[]; repositoryVisibility: "public" | "private" | "not-applicable";
+  next: Record<Locale, string[]>; liveUrl?: string; liveLabel?: LocalText; repositoryUrl?: string; screenshots?: { src: string; alt: LocalText; kind?: "desktop" | "mobile" }[]; illustration?: "case" | "archive" | "exam" | "map" | "data" | "wallet" | "mobile" | "games"; statusLabel?: LocalText; statusNote?: LocalText; repositoryVisibility: "public" | "private" | "not-applicable";
   confidentiality?: LocalText; hasCaseStudy: boolean; todo?: string;
 };
 
