@@ -38,7 +38,7 @@ export function InterfaceIllustration({ type, compact = false }: { type: Illustr
   </div>;
 
   if (type === "games") return <div className={`interface-art games-art ${compact ? "compact" : ""}`} aria-label="Illustrative online board game platform">
-    <div className="games-head"><div><small>KING'S LAND</small><b>Choose your table</b></div><Gamepad2 size={22}/></div>
+    <div className="games-head"><div><small>KING&apos;S LAND</small><b>Choose your table</b></div><Gamepad2 size={22}/></div>
     <div className="games-grid">
       <div className="game-tile"><span>♟</span><b>Chess</b><small>LIVE</small></div>
       <div className="game-tile"><span>◈</span><b>Check</b><small>LIVE</small></div>
