@@ -29,14 +29,16 @@ export function SiteHeader({ locale }: { locale: Locale }) {
   const otherLocale = locale === "en" ? "fr" : "en";
   const translatedPath = pathname.replace(/^\/(en|fr)/, `/${otherLocale}`);
   const pageActive = pathname.includes("/work") ? "work" : pathname.includes("/profile") || pathname.includes("/cv") ? "about" : pathname.includes("/contact") ? "contact" : active;
+  const sectionHref = (id: string) => id === "work" ? `/${locale}/work` : `/${locale}#${id}`;
   const toggleTheme = () => { const next = !dark; setDark(next); document.documentElement.dataset.theme = next ? "dark" : "light"; localStorage.setItem("theme", next ? "dark" : "light"); };
   return (
     <header className="site-header">
       <a className="skip-link" href="#main">{locale === "fr" ? "Aller au contenu" : "Skip to content"}</a>
       <div className="header-inner">
         <Link className="wordmark editorial-wordmark" href={`/${locale}#home`} aria-label="Yong Justice Numfor home"><span>YJ</span><i />PORTFOLIO</Link>
-        <nav className="desktop-nav editorial-nav" aria-label={locale === "fr" ? "Navigation principale" : "Primary navigation"}>{anchors[locale].map((item) => <Link data-active={pageActive === item.id} key={item.id} href={`/${locale}#${item.id}`}>{item.label}</Link>)}</nav>
+        <nav className="desktop-nav editorial-nav" aria-label={locale === "fr" ? "Navigation principale" : "Primary navigation"}>{anchors[locale].map((item) => <Link data-active={pageActive === item.id} key={item.id} href={sectionHref(item.id)}>{item.label}</Link>)}</nav>
         <div className="header-actions">
+          <Link className="cv-nav-link" href={`/${locale}/cv`}>{locale === "fr" ? "CV" : "CV"}</Link>
           <Link className="locale-link" href={translatedPath} hrefLang={otherLocale} aria-label={locale === "fr" ? "Passer en anglais / Switch to English" : "Switch to French / Passer en français"} title={locale === "fr" ? "Changer la langue / Change language" : "Change language / Changer la langue"}><span className={locale === "en" ? "is-current" : ""}>EN</span><span className="locale-divider">/</span><span className={locale === "fr" ? "is-current" : ""}>FR</span><span className="locale-hint">{locale === "fr" ? "LANGUE" : "LANGUAGE"}</span></Link>
           <button className="icon-button" onClick={toggleTheme} aria-label={dark ? (locale === "fr" ? "Utiliser le thème clair" : "Use light theme") : (locale === "fr" ? "Utiliser le thème sombre" : "Use dark theme")}>{dark ? <Sun size={17} /> : <Moon size={17} />}</button>
           <button className="icon-button menu-toggle" onClick={() => setOpen(!open)} aria-expanded={open} aria-controls="mobile-menu" aria-label={open ? (locale === "fr" ? "Fermer le menu" : "Close menu") : (locale === "fr" ? "Ouvrir le menu" : "Open menu")}>{open ? <X /> : <Menu />}</button>

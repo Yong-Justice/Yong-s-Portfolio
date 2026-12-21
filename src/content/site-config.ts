@@ -1,18 +1,19 @@
 export const siteConfig = {
   name: "Yong Justice Animbom Numfor",
-  professionalName: "Yong Justice Numfor",
+  professionalName: "Yong Justice Animbom Numfor",
   title: "IT & Digital Solutions Specialist",
-  expandedTitle: "IT & Digital Solutions Specialist | Web Applications, Technical Support & Customer Operations",
+  expandedTitle: "IT & Digital Solutions Specialist | Web & Android Applications, Technical Support, Data & Customer Operations",
   email: "yongjusticeanimbomnumfor@gmail.com",
-  phone: "+237 659 154 737",
+  phone: "+237 659 15 47 37",
+  secondaryPhone: "+237 675 15 02 37",
   whatsapp: "https://wa.me/237659154737",
   linkedin: "https://www.linkedin.com/in/yongjusticenumfor",
-  github: null as string | null, // TODO_GITHUB_PROFILE_URL
+  github: "https://github.com/Yong-Justice",
   location: "Bafoussam, Cameroon",
-  siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://example.com",
+  siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://yong-justice.vercel.app",
   cv: {
-    en: "/documents/Yong_Justice_Numfor_Portfolio_CV_EN_2026.pdf",
-    fr: "/documents/Yong_Justice_Numfor_Portfolio_CV_FR_2026.pdf",
+    en: "/en/cv",
+    fr: "/fr/cv",
   },
 } as const;
 
