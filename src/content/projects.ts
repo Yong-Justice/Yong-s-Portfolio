@@ -32,6 +32,8 @@ export const projects: Project[] = [
       { src: "/images/projects/nexacase/nexacase-desktop.png", alt: { en: "NexaCase demonstration sign-in screen on desktop", fr: "Écran de connexion de démonstration NexaCase sur ordinateur" } },
       { src: "/images/projects/nexacase/nexacase-mobile.png", alt: { en: "NexaCase responsive demonstration sign-in screen on mobile", fr: "Écran de connexion responsive de démonstration NexaCase sur mobile" } },
     ],
+    statusLabel: { en: "Portfolio MVP · fictional demo records", fr: "MVP de portfolio · données fictives" },
+    statusNote: { en: "The README describes a browser-only demonstration. Role switching is simulated; records persist in local browser storage, and uploaded files remain session-local. It is not a production case-management service.", fr: "Le README décrit une démonstration fonctionnant dans le navigateur. Le changement de rôle est simulé ; les dossiers restent dans le stockage local du navigateur et les fichiers ajoutés sont temporaires. Il ne s'agit pas d'un service de gestion de dossiers en production." },
     repositoryVisibility: "public",
   },
   {
@@ -55,6 +57,8 @@ export const projects: Project[] = [
       { src: "/images/projects/arkiva/arkiva-desktop.png", alt: { en: "Arkiva records-management demonstration sign-in screen on desktop", fr: "Écran de connexion de démonstration Arkiva sur ordinateur" } },
       { src: "/images/projects/arkiva/arkiva-mobile.png", alt: { en: "Arkiva responsive demonstration sign-in screen on mobile", fr: "Écran de connexion responsive de démonstration Arkiva sur mobile" } },
     ],
+    statusLabel: { en: "Portfolio MVP · simulated OCR", fr: "MVP de portfolio · OCR simulé" },
+    statusNote: { en: "The repository identifies the organisations and records as fictional. OCR is simulated, and the demo login/permissions are not a production security boundary.", fr: "Le dépôt précise que les organisations et dossiers sont fictifs. L'OCR est simulé et la connexion/gestion des rôles de démonstration ne constitue pas une sécurité de production." },
     repositoryVisibility: "public",
   },
   {
@@ -80,6 +84,8 @@ export const projects: Project[] = [
     ],
     liveUrl: "https://xn--n-deutschprfungen-d3b.com/",
     liveLabel: { en: "Visit platform", fr: "Visiter la plateforme" },
+    statusLabel: { en: "Private client work · private source", fr: "Projet client privé · source privée" },
+    statusNote: { en: "This is a client product. The case study intentionally excludes proprietary exam content, account details and administration data; only the contribution areas documented for the portfolio are shown.", fr: "Il s'agit d'un produit client. La fiche exclut volontairement les contenus d'examen propriétaires, les détails de comptes et les données d'administration ; seules les contributions documentées pour le portfolio sont présentées." },
     repositoryVisibility: "private", confidentiality: { en: "Private repository — client confidentiality", fr: "Dépôt privé — confidentialité client" },
   },
   {
@@ -99,6 +105,8 @@ export const projects: Project[] = [
     next: { en: ["Continue the field demonstration with local partners", "Validate reporting and verification workflows with residents and responders", "Replace illustrative map data with approved, real pilot information when available"], fr: ["Poursuivre la démonstration sur le terrain avec des partenaires locaux", "Valider les workflows de signalement et de vérification avec habitants et intervenants", "Remplacer les données cartographiques illustratives par des informations réelles approuvées lorsqu’elles seront disponibles"] },
     liveUrl: "https://mboa-fix.vercel.app/",
     liveLabel: { en: "Visit MboaFix", fr: "Visiter MboaFix" },
+    statusLabel: { en: "Live demonstration · pre-pilot", fr: "Démonstration en ligne · pré-pilote" },
+    statusNote: { en: "The deployed site is a functional demonstration prototype. Example map counts and statuses are illustrative and must not be interpreted as verified environmental impact or live community-response metrics.", fr: "Le site déployé est un prototype de démonstration fonctionnel. Les volumes et statuts cartographiques sont illustratifs et ne représentent pas un impact environnemental vérifié ni des statistiques réelles de réponse communautaire." },
     repositoryVisibility: "not-applicable",
   },
   {
