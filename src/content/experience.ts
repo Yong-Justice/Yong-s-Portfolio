@@ -22,7 +22,7 @@ export const experience: Record<Locale, Experience[]> = {
       points: [
         "Reviewed identity documents and supporting evidence, reconciled declared information with submitted records, and documented inconsistencies.",
         "Performed customer due-diligence checks, including PEP, sanctions and adverse-media screening; reviewed alerts and escalated cases requiring specialist assessment.",
-        "Followed transfer operations, beneficiary details and supporting documents; requested additional information where necessary.",
+        "Reviewed source-of-funds documents for higher-value transfers, followed beneficiary details and supporting documents, and requested additional information where necessary.",
         "Contributed to quality checks and operational reporting while handling approximately 50 files or customer requests per day, depending on activity.",
       ],
     },
@@ -86,7 +86,7 @@ export const experience: Record<Locale, Experience[]> = {
       points: [
         "Vérification des pièces d'identité et justificatifs, rapprochement des informations déclarées et des documents fournis, et documentation des incohérences.",
         "Contrôles de vigilance client, notamment filtrage PEP, sanctions et médias défavorables ; examen des alertes et escalade des cas nécessitant une analyse spécialisée.",
-        "Suivi des opérations de transfert, des bénéficiaires et des justificatifs ; demandes d'informations complémentaires lorsque nécessaire.",
+        "Examen des justificatifs d'origine des fonds pour les transferts de montant élevé, suivi des bénéficiaires et autres pièces ; demandes d'informations complémentaires lorsque nécessaire.",
         "Participation aux contrôles qualité et au reporting opérationnel, avec environ 50 dossiers ou demandes clients traités par jour selon l'activité.",
       ],
     },
