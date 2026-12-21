@@ -27,6 +27,16 @@ export const experience: Record<Locale, Experience[]> = {
       ],
     },
     {
+      period: "Oct 2024",
+      role: "Volunteer Secretary",
+      organisation: "Cameroon International Tech Summit",
+      location: "Palais des Congrès, Yaoundé",
+      points: [
+        "Supported event administration and communication during a technology summit attended by more than 10,000 participants.",
+        "Worked in an event environment involving technology and financial-service partners, including MTN, Ecobank, Ejara and PaySika.",
+      ],
+    },
+    {
       period: "Aug 2022 — Feb 2024",
       role: "Customer Service Agent",
       organisation: "One Transfer / TransferGratis",
@@ -35,16 +45,6 @@ export const experience: Record<Locale, Experience[]> = {
         "Supported customers in French and English by phone and messaging, answering account, KYC and money-transfer questions.",
         "Followed up with users who had difficulty completing registration or identity verification, explained the next steps and routed cases needing additional review.",
         "Maintained clear customer communication and followed service procedures through resolution.",
-      ],
-    },
-    {
-      period: "Oct 2024",
-      role: "Volunteer Secretary",
-      organisation: "Cameroon International Tech Summit",
-      location: "Palais des Congrès, Yaoundé",
-      points: [
-        "Supported event administration and communication during a technology summit attended by more than 10,000 participants.",
-        "Worked in an event environment involving technology and financial-service partners, including MTN, Ecobank, Ejara and PaySika.",
       ],
     },
     {
@@ -91,6 +91,16 @@ export const experience: Record<Locale, Experience[]> = {
       ],
     },
     {
+      period: "oct. 2024",
+      role: "Secrétaire bénévole",
+      organisation: "Cameroon International Tech Summit",
+      location: "Palais des Congrès, Yaoundé",
+      points: [
+        "Appui administratif et communication lors d'un sommet technologique ayant accueilli plus de 10 000 participants.",
+        "Participation dans un environnement réunissant des partenaires technologiques et financiers, dont MTN, Ecobank, Ejara et PaySika.",
+      ],
+    },
+    {
       period: "août 2022 — févr. 2024",
       role: "Agent de service client",
       organisation: "One Transfer / TransferGratis",
@@ -99,16 +109,6 @@ export const experience: Record<Locale, Experience[]> = {
         "Assistance des clients en français et en anglais par téléphone et messagerie pour les questions de compte, de KYC et de transfert d'argent.",
         "Suivi des utilisateurs rencontrant des difficultés d'inscription ou de vérification d'identité, explication des étapes suivantes et orientation des cas nécessitant un examen complémentaire.",
         "Communication claire avec les clients et respect des procédures de service jusqu'à la résolution.",
-      ],
-    },
-    {
-      period: "oct. 2024",
-      role: "Secrétaire bénévole",
-      organisation: "Cameroon International Tech Summit",
-      location: "Palais des Congrès, Yaoundé",
-      points: [
-        "Appui administratif et communication lors d'un sommet technologique ayant accueilli plus de 10 000 participants.",
-        "Participation dans un environnement réunissant des partenaires technologiques et financiers, dont MTN, Ecobank, Ejara et PaySika.",
       ],
     },
     {
