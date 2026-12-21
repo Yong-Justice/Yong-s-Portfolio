@@ -275,3 +275,7 @@ body{background:var(--cream);color:var(--editorial-ink)}h1,h2,h3,.related a{font
  .hero-snapshot-link small{font-size:.5rem}
  .visual-placeholder{min-height:220px;padding:24px 20px}
 }
+
+
+.project-category{display:block;margin:3px 0 12px;color:var(--magenta);font:700 .68rem var(--font-mono);letter-spacing:.08em;text-transform:uppercase}
+@media(max-width:700px){.project-category{font-size:.59rem;line-height:1.45}}
