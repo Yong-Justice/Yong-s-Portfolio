@@ -1,10 +1,10 @@
 "use client";
 
-import { Menu, Moon, Sun, X } from "lucide-react";
+import { Ellipsis, Moon, Sun, X } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import type { Locale } from "@/src/content/site-config";
+import { siteConfig, type Locale } from "@/src/content/site-config";
 
 const anchors = {
   en: [{ id: "home", label: "Home" }, { id: "about", label: "About" }, { id: "skills", label: "Skills" }, { id: "experience", label: "Experience" }, { id: "work", label: "Work" }, { id: "motion", label: "Motion design" }, { id: "contact", label: "Contact" }],
@@ -41,10 +41,10 @@ export function SiteHeader({ locale }: { locale: Locale }) {
           <Link className="cv-nav-link" href={`/${locale}/cv`}>{locale === "fr" ? "CV" : "CV"}</Link>
           <Link className="locale-link" href={translatedPath} hrefLang={otherLocale} aria-label={locale === "fr" ? "Passer en anglais / Switch to English" : "Switch to French / Passer en français"} title={locale === "fr" ? "Changer la langue / Change language" : "Change language / Changer la langue"}><span className={locale === "en" ? "is-current" : ""}>EN</span><span className="locale-divider">/</span><span className={locale === "fr" ? "is-current" : ""}>FR</span><span className="locale-hint">{locale === "fr" ? "LANGUE" : "LANGUAGE"}</span></Link>
           <button className="icon-button" onClick={toggleTheme} aria-label={dark ? (locale === "fr" ? "Utiliser le thème clair" : "Use light theme") : (locale === "fr" ? "Utiliser le thème sombre" : "Use dark theme")}>{dark ? <Sun size={17} /> : <Moon size={17} />}</button>
-          <button className="icon-button menu-toggle" onClick={() => setOpen(!open)} aria-expanded={open} aria-controls="mobile-menu" aria-label={open ? (locale === "fr" ? "Fermer le menu" : "Close menu") : (locale === "fr" ? "Ouvrir le menu" : "Open menu")}>{open ? <X /> : <Menu />}</button>
+          <button className="icon-button menu-toggle" onClick={() => setOpen(!open)} aria-expanded={open} aria-controls="mobile-menu" aria-label={open ? (locale === "fr" ? "Fermer le menu" : "Close menu") : (locale === "fr" ? "Ouvrir le menu" : "Open menu")} title={open ? (locale === "fr" ? "Fermer le menu" : "Close menu") : (locale === "fr" ? "Ouvrir le menu" : "Open menu")}>{open ? <X /> : <Ellipsis />}</button>
         </div>
       </div>
-      {open && <div id="mobile-menu" className="mobile-sheet editorial-menu" role="dialog" aria-modal="true" aria-label={locale === "fr" ? "Navigation principale" : "Primary navigation"}><span className="index">NAV / {locale.toUpperCase()}</span><nav>{anchors[locale].map((item, i) => <Link key={item.id} href={`/${locale}#${item.id}`}><span>0{i + 1}</span>{item.label}</Link>)}</nav><p>{locale === "en" ? "Useful systems, clearly explained." : "Des systèmes utiles, clairement expliqués."}</p></div>}
+      {open && <div id="mobile-menu" className="mobile-sheet editorial-menu" role="dialog" aria-modal="true" aria-label={locale === "fr" ? "Navigation principale" : "Primary navigation"}><span className="index">NAV / {locale.toUpperCase()}</span><nav>{anchors[locale].map((item, i) => <Link key={item.id} href={sectionHref(item.id)} onClick={() => setOpen(false)}><span>0{i + 1}</span>{item.label}</Link>)}</nav><div className="mobile-menu-contact"><Link href={`/${locale}/cv`} onClick={() => setOpen(false)}>CV</Link><a href={`mailto:${siteConfig.email}`}>Email</a><a href={siteConfig.whatsapp} target="_blank" rel="noreferrer">WhatsApp</a></div><p>{locale === "en" ? "Useful systems, clearly explained." : "Des systèmes utiles, clairement expliqués."}</p></div>}
     </header>
   );
 }
