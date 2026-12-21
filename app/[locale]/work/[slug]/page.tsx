@@ -140,12 +140,12 @@ export default async function CaseStudy({ params }: { params: Promise<{ locale: 
                     <figure className={mobile ? "mobile-capture" : "desktop-capture"} key={shot.src}>
                       <Image
                         src={shot.src}
-                        alt={shot.alt[locale]}
+                        alt={fr ? "Aperçu illustratif du projet." : "Illustrative project preview."}
                         width={mobile ? 390 : 1440}
                         height={mobile ? 844 : 1000}
                         sizes={mobile ? "390px" : "(max-width: 900px) 100vw, 900px"}
                       />
-                      <figcaption>{shot.alt[locale]}</figcaption>
+                      <figcaption>{fr ? "Aperçu illustratif — consulte le projet via le lien." : "Illustrative preview — visit the project using the link above."}</figcaption>
                     </figure>
                   );
                 })}
