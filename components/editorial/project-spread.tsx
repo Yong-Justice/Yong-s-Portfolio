@@ -17,6 +17,7 @@ export function ProjectSpread({ project, locale, order }: { project: Project; lo
       <div className="editorial-inner project-layout">
         <div className="project-copy">
           <span className="scribble-label">project / {String(order).padStart(2, "0")}</span>
+          <span className="project-category">{project.category[locale]}</span>
           <h2>{project.name}</h2>
           {project.statusLabel && <span className="project-stage">{project.statusLabel[locale]}</span>}
           <p className="project-summary">{project.summary[locale]}</p>
